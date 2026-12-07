@@ -173,6 +173,7 @@
 - [Starlette Prometheus](https://github.com/perdy/starlette-prometheus) - Prometheus integration for FastAPI and Starlette.
 - [Strawberry GraphQL](https://github.com/strawberry-graphql/strawberry) - Python GraphQL library based on dataclasses.
 - [Pydantic Resolve](https://github.com/KLR-Pattern/pydantic-resolve) -  Turns pydantic class into a powerful composable computing container by introducing resolve and post-process hooks.
+- [Webhook DLQ Shield](https://github.com/PabloIan92/webhook-dlq-shield) - FastAPI and SQLite WAL webhook intake service with SHA-256 idempotency deduplication, persistent dead-letter queue, exponential-backoff replay worker, HMAC verification, and Slack/Telegram alerting.
 
 ## Resources
 
