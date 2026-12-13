@@ -338,6 +338,7 @@ Compute:
 - [Slackers](https://github.com/uhavin/slackers) - Slack webhooks API.
 - [TermPair](https://github.com/cs01/termpair) - View and control terminals from your browser with end-to-end encryption.
 - [Universities](https://github.com/ycd/universities) - API service for obtaining information about +9600 universities worldwide.
+- [Y-Point](https://github.com/ExileLine/y-point) - Lightweight, self-hosted multi-agent collaborative runtime platform built with FastAPI, PydanticAI, AG-UI SSE, OpenSandbox, pgvector, Vision OCR, and built-in analytics.
 
 ## Sponsors
 
