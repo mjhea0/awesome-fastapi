@@ -114,6 +114,7 @@
  
 ### Dependency Injection
 
+- [Dishka](https://github.com/reagento/dishka) - Dependency injection framework with scopes, providers and a FastAPI integration.
 - [modern-di](https://github.com/modern-python/modern-di) - Dependency injection framework with IoC container and scopes, with a [FastAPI integration](https://github.com/modern-python/modern-di-fastapi).
 - [Wireup](https://github.com/maldoinc/wireup) - Inject dependencies with zero runtime overhead in FastAPI; Share dependencies across web, cli or other interfaces.
 
