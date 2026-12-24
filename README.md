@@ -132,6 +132,8 @@
 
 - [Scalar](https://github.com/scalar/scalar) - API reference and documentation tool with a FastAPI integration.  ### Email
 
+### Email
+
 - [FastAPI Mail](https://github.com/sabuhish/fastapi-mail) - Lightweight mail system for sending emails and attachments (individual and bulk).
 
 ### Utils
