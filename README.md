@@ -111,6 +111,7 @@
 - [Pydantic-SQLAlchemy](https://github.com/tiangolo/pydantic-sqlalchemy) - Convert SQLAlchemy models to [Pydantic](https://pydantic.dev/docs/) models.
 - [FastAPI-CamelCase](https://nf1s.github.io/fastapi-camelcase/) - CamelCase JSON support for FastAPI utilizing [Pydantic](https://pydantic.dev/docs/).
   - [CamelCase Models with FastAPI and Pydantic](https://medium.com/analytics-vidhya/camel-case-models-with-fast-api-and-pydantic-5a8acb6c0eee) - Accompanying blog post from the author of the extension.
+- [csv-sql-inference](https://github.com/claytomode/csv-sql-inference) - Generate [SQLModel](https://sqlmodel.tiangolo.com/) classes and `CREATE TABLE` statements from CSV files, with strict types inferred from the data.
  
 ### Dependency Injection
 
