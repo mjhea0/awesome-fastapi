@@ -338,7 +338,8 @@ Compute:
 - [Slackers](https://github.com/uhavin/slackers) - Slack webhooks API.
 - [TermPair](https://github.com/cs01/termpair) - View and control terminals from your browser with end-to-end encryption.
 - [Universities](https://github.com/ycd/universities) - API service for obtaining information about +9600 universities worldwide.
-
+- [WhatsApp Clinic Booking Bot V35](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) - Self-hosted FastAPI webhook bridge + n8n workflow engine + Meta WhatsApp Cloud API for 24/7 clinic appointment booking, bilingual EN/FR routing, Google Calendar sync, and 24h reminders ([Pro Kit](https://whop.com/hadj-studio/)).
+- 
 ## Sponsors
 
 Please support this open source project by checking out our sponsors:
