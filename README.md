@@ -68,6 +68,7 @@
 
 - [FastAPI Guard](https://github.com/rennf93/fastapi-guard) - Rate Limiting, Automatically Ban IPs, Penetration Attack Detection, Whitelist/blacklist (countries, IPs, Cloud Providers), User Agent Filtering, Geolocation, Redis integration for persistence, and more.
 - [secure](https://github.com/TypeError/secure) - Define and apply HTTP security headers consistently in FastAPI apps using ASGI middleware and a single configuration object.
+- [Sentinel Quant Compliance OS](https://whop.com/hadj-studio/products/sentinel-quant-hedge-fund-compliance-os-sec-17a-4-mifid-ii-dora/) - FastAPI + PostgreSQL 16 WORM / FORCE RLS trade-surveillance and SEC 17a-4 / MiFID II / DORA compliance verification engine for quantitative trading desks (Commercial). [Docs](https://hadjsaidaissa8-ctrl.github.io/hadj-studio-automation-kit/)
 
 ### Databases
 
