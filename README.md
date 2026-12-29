@@ -63,6 +63,7 @@
 - [FastAPI Simple Security](https://github.com/mrtolkien/fastapi_simple_security) - Out-of-the-box API key security manageable through path operations.
 - [FastAPI Users](https://github.com/fastapi-users/fastapi-users) - Account management, authentication, authorization.
 - [FastAPI Zitadel Auth](https://github.com/cleanenergyexchange/fastapi-zitadel-auth) - OAuth2 using the IAM platform [Zitadel](https://github.com/zitadel/zitadel).
+- [Identity Plan Kit](https://github.com/Harut8/identity-plan-kit) - Authentication, RBAC, subscription plans, and usage tracking.
 
 ### CyberSecurity
 
