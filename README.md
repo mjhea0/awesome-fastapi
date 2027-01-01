@@ -116,6 +116,7 @@
 
 - [modern-di](https://github.com/modern-python/modern-di) - Dependency injection framework with IoC container and scopes, with a [FastAPI integration](https://github.com/modern-python/modern-di-fastapi).
 - [Wireup](https://github.com/maldoinc/wireup) - Inject dependencies with zero runtime overhead in FastAPI; Share dependencies across web, cli or other interfaces.
+- [Injex](https://github.com/vshulcz/injex) - Zero-dependency typed DI container with FastAPI integration and CI route validation.
 
 ### Developer Tools
 
